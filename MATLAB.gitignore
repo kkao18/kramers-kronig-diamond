@@ -1,0 +1,8 @@
+# MATLAB autosaves
+*.asv
+*.m~
+*.autosave
+*.bak
+
+# MATLAB Drive
+.MATLABDriveTag
