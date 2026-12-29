@@ -4,8 +4,8 @@ data = readtable('Phillip.csv','VariableNamingRule', 'preserve');
 wavelength = data.('wl'); % micrometers
 n = data.('n');
 k = data.('k');
-omega = data.('wl'); % hz
-% head(wavelength); % check values
+c = 299792458; % speed of light, m/s
+omega = 2*pi*c ./ (wavelength*1e-6); % rad/s, wavelength is in um
 
 % interpolate for uniform frequency
 uniform_Omega = linspace(min(omega),max(omega),176)';
@@ -44,6 +44,7 @@ xlabel('Wavelength (nm)')
 ylabel('Refractive Index')
 title('Reconstructed vs Tabulated Refractive Indices')
 legend('Reconstructed','Tabulated')
+xlim([0 850])
 %% uv band (<230nm) absorption set to zero
 mod_k = k;
 mod_k(wavelength < 0.23) = 0;
