@@ -4,7 +4,7 @@ data = readtable('Phillip.csv','VariableNamingRule', 'preserve');
 wavelength = data.('wl'); % micrometers
 n = data.('n');
 k = data.('k');
-omega = data.('w'); % hz
+omega = data.('wl'); % hz
 % head(wavelength); % check values
 
 % interpolate for uniform frequency
