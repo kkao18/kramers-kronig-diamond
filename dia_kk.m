@@ -1,6 +1,6 @@
 %% import and classify data
 
-data = readtable('Phillip (version 1).xlsb.csv','VariableNamingRule', 'preserve');
+data = readtable('Phillip.csv','VariableNamingRule', 'preserve');
 wavelength = data.('wl'); % micrometers
 n = data.('n');
 k = data.('k');
